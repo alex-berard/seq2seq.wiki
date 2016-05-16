@@ -19,8 +19,16 @@
 
 ### Character-level translation
 * [Character-based Neural Machine Translation](http://arxiv.org/abs/1511.04586), Ling et al. (2015)
+
+> Representations of words are computed from their character sequences.
+
 * [Achieving Open Vocabulary Neural Machine Translation with Hybrid Word-Character Models](http://arxiv.org/abs/1604.00788), Luong and Manning (2016)
+
+> Word representations are taken from an embedding matrix as usual. However, instead of mapping out-of-vocabulary words to UNK, a RNN is used to compute a representation. An RNN is also used in the decoding to output unknown words.
+
 * [A Character-level Decoder without Explicit Segmentation for Neural Machine Translation](http://arxiv.org/abs/1603.06147), Chung, Cho and Bengio (2016)
+
+> They do translation at the character level (no tokenization into words).
 
 ### Transfer-learning
 * [Improving Neural Machine Translation Models with Monolingual Data](http://arxiv.org/abs/1511.06709), Sennrich et al. (2015)
